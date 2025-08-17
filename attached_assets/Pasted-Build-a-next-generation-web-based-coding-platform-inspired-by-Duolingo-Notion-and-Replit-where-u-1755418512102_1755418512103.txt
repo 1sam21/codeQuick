@@ -1,0 +1,119 @@
+Build a next-generation web-based coding platform inspired by Duolingo, Notion, and Replit — where users can learn, code, and build projects with the help of a friendly, delightful AI assistant. Leverage the OpenRouter API for advanced AI chat capabilities, Supabase for scalable backend, and React (with Tailwind CSS) for a warm, welcoming UI.
+
+Core Features
+User Authentication & Profiles
+
+Support flexible sign-up/login (email, GitHub, Google).
+
+Personalize onboarding: avatars, nickname, and fun welcome messages (“Welcome back, [Tarun]! Ready to create something awesome today?”).
+
+User profiles include XP points, project badges, “About Me,” theme/customization settings.
+
+Project Management
+
+Create, edit, and delete coding projects in a unified workspace.
+
+Each project workspace features a lively code editor, draggable/resizable panels, file explorer, real-time preview, and integrated terminal.
+
+Project tiles in lists show hero icons, progress, last update, and “lovable” celebratory status (“Your Magic Portfolio: 🚀 Updated 2 hours ago!”).
+
+Options for project sharing (public/private), exporting to GitHub, or downloading as zip.
+
+Code Editor & Execution
+
+Modern Monaco-based code editor with multi-language syntax highlighting, autocompletion, intelligent AI hints, and live linting.
+
+One-click “Run” (for supported languages and browser-safe execution), code formatting, error hints, and “fix with AI” buttons.
+
+Keyboard shortcuts, mobile-friendly controls, customizable themes/fonts.
+
+Workspace Design
+
+Adaptive layout: pastel/polished color themes, rounded corners, playful transitions, and hover/tap effects.
+
+Left sidebar for navigation (Home, Projects, Chatbot, Database, Deploy, Help, Profile).
+
+Topbar: notifications, usage stats, AI token counter, profile, and quick settings.
+
+Smiley mascot that waves, dances, or animates on milestones or errors (“Oops, that didn’t work — need some help?”).
+
+AI Chatbot Integration
+
+Chat panel powered by OpenRouter, giving access to ChatGPT, Gemini, and more.
+
+Persistent, searchable conversation history, tailored code assistance.
+
+AI can: generate code, debug/fix issues, explain concepts, suggest best practices, review user code, and celebrate user success (“Great job fixing that bug!”).
+
+“Ask for a challenge” and “Surprise me!” buttons for playful engagement.
+
+Option for context-sensitive AI (sees the current file/project for personalized help).
+
+Database & Backend
+
+Integrated database manager (Supabase or others): manage tables, query data, view records, connect to projects seamlessly.
+
+Easy-to-use forms for setup — AI can guide users through database creation, table design, basic CRUD operations.
+
+Deployment
+
+One-click deploy to Netlify, Vercel, or custom hosting.
+
+Friendly state/feedback with deployment animations and progress (“🎉 Your project is live!”).
+
+Direct integration with GitHub for CI/CD and export.
+
+Terminal
+
+Embedded terminal for running commands, installing packages, debugging.
+
+Pre-populated with helpful starter commands, ready-to-run snippets.
+
+Fun “Easter egg” responses (type “hello” and mascot says Hi!).
+
+Accessibility & Delight
+
+Keyboard and screen reader support, high contrast, scalable fonts.
+
+Confetti effects, positive sound cues (optional), playful error/empty states (“No code yet — let’s make some magic!”).
+
+Milestone celebrations: XP, badges, streaks (“3 days coding streak!”).
+
+Personalization & Community
+
+Let users customize themes, color palettes, fonts, and mascot styles.
+
+Community templates with star rating, comments, “Remix” button to fork and try out.
+
+Leaderboards for most creative/active coders (opt-in), achievement badges.
+
+Interactive onboarding/tutorials, with mascot leading the way.
+
+Notifications & Analytics
+
+In-app notifications for invites, comments, AI limits, deploy status.
+
+Usage dashboard showing progress, project stats, and AI interactions.
+
+Technical Backbone
+
+React + TypeScript frontend (single page app).
+
+Tailwind or Mantine UI with design tokens for easy theming.
+
+Supabase (or comparable) for auth, database, storage.
+
+Secure storage of projects and chat history.
+
+OpenRouter API for robust, scalable AI assistance.
+
+Real-time sync and autosave (with undo/redo).
+
+Design Inspiration
+Draw visual and UX cues from:
+
+Duolingo: Friendly mascot, progress streaks, confetti, and badges.
+
+Notion: Smooth page transitions, pastel themes, frictionless experience.
+
+Replit & Lovable.dev: Code-first layouts, integrated AI creativity, easy sharing/collaboration.
