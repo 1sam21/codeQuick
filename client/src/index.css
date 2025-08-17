@@ -1,0 +1,348 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary Colors - Duolingo-inspired green */
+  --primary: hsl(102, 84%, 40%);
+  --primary-50: hsl(102, 84%, 95%);
+  --primary-100: hsl(102, 84%, 90%);
+  --primary-200: hsl(102, 84%, 80%);
+  --primary-300: hsl(102, 84%, 70%);
+  --primary-400: hsl(102, 84%, 60%);
+  --primary-500: hsl(102, 84%, 50%);
+  --primary-600: hsl(102, 84%, 40%);
+  --primary-700: hsl(102, 84%, 30%);
+  --primary-foreground: hsl(0, 0%, 100%);
+
+  /* Secondary Colors - Purple */
+  --secondary: hsl(244, 75%, 57%);
+  --secondary-50: hsl(244, 75%, 97%);
+  --secondary-100: hsl(244, 75%, 90%);
+  --secondary-200: hsl(244, 75%, 80%);
+  --secondary-300: hsl(244, 75%, 70%);
+  --secondary-400: hsl(244, 75%, 60%);
+  --secondary-500: hsl(244, 75%, 57%);
+  --secondary-600: hsl(244, 75%, 50%);
+  --secondary-700: hsl(244, 75%, 40%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+
+  /* Accent Colors - Amber */
+  --accent: hsl(38, 92%, 50%);
+  --accent-50: hsl(38, 92%, 95%);
+  --accent-100: hsl(38, 92%, 90%);
+  --accent-200: hsl(38, 92%, 80%);
+  --accent-300: hsl(38, 92%, 70%);
+  --accent-400: hsl(38, 92%, 60%);
+  --accent-500: hsl(38, 92%, 50%);
+  --accent-600: hsl(38, 92%, 40%);
+  --accent-foreground: hsl(0, 0%, 100%);
+
+  /* Soft Gray Background */
+  --soft-gray: hsl(210, 40%, 98%);
+  --muted-gray: hsl(215, 16%, 47%);
+
+  /* Base Colors */
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(210, 25%, 8%);
+  --card: hsl(210, 40%, 98%);
+  --card-foreground: hsl(210, 25%, 8%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(210, 25%, 8%);
+
+  /* Muted Colors */
+  --muted: hsl(210, 16%, 90%);
+  --muted-foreground: hsl(215, 16%, 47%);
+
+  /* Destructive Colors */
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+
+  /* Border and Input */
+  --border: hsl(210, 16%, 90%);
+  --input: hsl(210, 16%, 95%);
+  --ring: hsl(102, 84%, 40%);
+
+  /* Chart Colors */
+  --chart-1: hsl(102, 84%, 40%);
+  --chart-2: hsl(244, 75%, 57%);
+  --chart-3: hsl(38, 92%, 50%);
+  --chart-4: hsl(173, 58%, 39%);
+  --chart-5: hsl(348, 83%, 47%);
+
+  /* Sidebar Colors */
+  --sidebar-background: hsl(210, 40%, 98%);
+  --sidebar-foreground: hsl(210, 25%, 8%);
+  --sidebar-primary: hsl(102, 84%, 40%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(210, 16%, 95%);
+  --sidebar-accent-foreground: hsl(102, 84%, 40%);
+  --sidebar-border: hsl(210, 16%, 90%);
+  --sidebar-ring: hsl(102, 84%, 40%);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  --font-serif: 'Georgia', serif;
+  --font-mono: 'Fira Code', 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
+
+  /* Border Radius */
+  --radius: 0.75rem;
+
+  /* Shadows - Minimal for clean design */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+  /* Spacing */
+  --spacing: 0.25rem;
+
+  /* Animations */
+  --animate-bounce: bounce 1s infinite;
+  --animate-pulse: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-spin: spin 1s linear infinite;
+}
+
+.dark {
+  --background: hsl(210, 25%, 8%);
+  --foreground: hsl(210, 40%, 95%);
+  --card: hsl(210, 25%, 10%);
+  --card-foreground: hsl(210, 40%, 95%);
+  --popover: hsl(210, 25%, 8%);
+  --popover-foreground: hsl(210, 40%, 95%);
+  --muted: hsl(210, 25%, 15%);
+  --muted-foreground: hsl(215, 16%, 65%);
+  --border: hsl(210, 25%, 15%);
+  --input: hsl(210, 25%, 15%);
+  --sidebar-background: hsl(210, 25%, 10%);
+  --sidebar-foreground: hsl(210, 40%, 95%);
+  --sidebar-accent: hsl(210, 25%, 15%);
+  --sidebar-border: hsl(210, 25%, 15%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-soft-gray text-foreground;
+    font-feature-settings: 'cv01', 'cv02', 'cv03', 'cv04';
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+
+  h1 {
+    @apply text-3xl lg:text-4xl;
+  }
+
+  h2 {
+    @apply text-2xl lg:text-3xl;
+  }
+
+  h3 {
+    @apply text-xl lg:text-2xl;
+  }
+
+  code {
+    @apply font-mono text-sm bg-muted px-1.5 py-0.5 rounded;
+  }
+
+  pre {
+    @apply font-mono text-sm bg-muted p-4 rounded-lg overflow-auto;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-primary-foreground hover:bg-primary-600 focus:ring-primary;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-secondary-foreground hover:bg-secondary-600 focus:ring-secondary;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-accent-foreground hover:bg-accent-600 focus:ring-accent;
+  }
+
+  .card-hover {
+    @apply transition-all duration-200 hover:shadow-md hover:-translate-y-0.5;
+  }
+
+  .mascot-bounce {
+    animation: bounce 2s infinite;
+  }
+
+  .animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .animate-bounce-gentle {
+    animation: bounce 2s infinite;
+  }
+
+  .glassmorphism {
+    @apply backdrop-blur-sm bg-white/80 border border-white/20;
+  }
+
+  .gradient-primary {
+    background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-600) 100%);
+  }
+
+  .gradient-secondary {
+    background: linear-gradient(135deg, var(--secondary-500) 0%, var(--secondary-600) 100%);
+  }
+
+  .gradient-accent {
+    background: linear-gradient(135deg, var(--accent-500) 0%, var(--accent-600) 100%);
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, var(--primary-600) 0%, var(--secondary-600) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+@layer utilities {
+  .text-muted-gray {
+    color: var(--muted-gray);
+  }
+
+  .bg-soft-gray {
+    background-color: var(--soft-gray);
+  }
+
+  .border-soft {
+    border-color: var(--border);
+  }
+
+  .ring-primary {
+    --tw-ring-color: var(--primary);
+  }
+
+  .ring-secondary {
+    --tw-ring-color: var(--secondary);
+  }
+
+  .ring-accent {
+    --tw-ring-color: var(--accent);
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  .line-clamp-3 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+  }
+}
+
+/* Custom animations for Duolingo-like effects */
+@keyframes confetti-fall {
+  0% { 
+    transform: translateY(-100vh) rotate(0deg); 
+    opacity: 1; 
+  }
+  100% { 
+    transform: translateY(100vh) rotate(720deg); 
+    opacity: 0; 
+  }
+}
+
+.confetti-piece {
+  animation: confetti-fall 3s linear infinite;
+}
+
+@keyframes mascot-wave {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-10deg); }
+  75% { transform: rotate(10deg); }
+}
+
+.mascot-wave {
+  animation: mascot-wave 1s ease-in-out infinite;
+}
+
+@keyframes celebratory-bounce {
+  0%, 20%, 53%, 80%, 100% { 
+    transform: translateY(0); 
+  }
+  40%, 43% { 
+    transform: translateY(-15px); 
+  }
+  70% { 
+    transform: translateY(-7px); 
+  }
+}
+
+.celebratory-bounce {
+  animation: celebratory-bounce 1s ease-in-out infinite;
+}
+
+/* Monaco Editor integration styles */
+.monaco-editor {
+  @apply rounded-lg;
+}
+
+.monaco-editor .margin {
+  background-color: transparent !important;
+}
+
+/* Smooth transitions for all interactive elements */
+button, a, [role="button"] {
+  @apply transition-all duration-200 ease-in-out;
+}
+
+/* Focus states for accessibility */
+:focus-visible {
+  @apply outline-none ring-2 ring-primary ring-offset-2;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--muted-foreground);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
